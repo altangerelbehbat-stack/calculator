@@ -209,6 +209,7 @@
             button7.TabIndex = 12;
             button7.Text = "1";
             button7.UseVisualStyleBackColor = true;
+            button7.Click += button7_Click;
             // 
             // button8
             // 

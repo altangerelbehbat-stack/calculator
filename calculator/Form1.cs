@@ -165,5 +165,10 @@ namespace calculator
             double val = double.Parse(txtDisplay.Text);
             txtDisplay.Text = (-val).ToString();
         }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
